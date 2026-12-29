@@ -1,0 +1,28 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "prompt-vault",
+  "version": "0.2.0",
+  "description": "Find original mobile UX and website design patterns and compose editable implementation briefs from the local Prompt-Vault catalog.",
+  "author": {
+    "name": "Prompt-Vault contributors"
+  },
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Prompt-Vault",
+        "shortDescription": "Original UI pattern guidance",
+        "longDescription": "Search the local read-only catalog of 32 mobile patterns, 20 connected app journeys and 32 website sections. Retrieve authored prompts or compose a deterministic editable mobile build brief with source links and verification limits. Does not browse, write project files, call AI models or deploy.",
+        "developerName": "Prompt-Vault contributors",
+        "category": "Developer Tools",
+        "capabilities": [
+          "Read"
+        ],
+        "defaultPrompt": [
+          "Find a mobile onboarding pattern.",
+          "Create an editable build brief for a private journal app.",
+          "Find a website pricing layout."
+        ]
+      }
+    }
+  }
+}
